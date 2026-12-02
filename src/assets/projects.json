@@ -1,5 +1,40 @@
 [
 	{
+		"name": "odjazd",
+		"year": 2026,
+		"images": [
+			{
+				"alt": "Odjazd app icon",
+				"src": "assets/odjazd-icon.webp",
+				"width": 512,
+				"height": 512
+			}
+		],
+		"interactions": [
+			{
+				"name": "kmp",
+				"url": "https://www.jetbrains.com/kotlin-multiplatform/"
+			},
+			{
+				"name": "java",
+				"url": "https://openjdk.org/"
+			},
+			{
+				"name": "springboot",
+				"url": "https://spring.io/projects/spring-boot"
+			},
+			{
+				"name": "android",
+				"url": "https://developer.android.com/"
+			},
+			{
+				"name": "ios",
+				"url": "https://developer.apple.com/ios/"
+			}
+		],
+		"enabled": true
+	},
+	{
 		"name": "hmd",
 		"year": 2026,
 		"images": [

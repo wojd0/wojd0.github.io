@@ -45,9 +45,22 @@
 		"gemini": "Gemini",
 		"swift": "Swift",
 		"swiftui": "SwiftUI",
-		"macos": "macOS"
+		"macos": "macOS",
+		"kmp": "Kotlin Multiplatform",
+		"java": "Java",
+		"springboot": "Spring Boot",
+		"android": "Android",
+		"ios": "iOS"
 	},
 	"projects": {
+		"odjazd": {
+			"title": "Odjazd",
+			"imageAlt": "Odjazd app icon",
+			"description": [
+				"A train timetable app for Poland with connection search, live station boards, real‑time delays, disruptions, and ticket storage.",
+				"Built with Kotlin Multiplatform, offering a native UI experience on both Android and iOS."
+			]
+		},
 		"hmd": {
 			"title": "Handy Menu Dashboard",
 			"imageAlt": "Screenshot of the Handy Menu Dashboard macOS app",

@@ -45,9 +45,22 @@
 		"gemini": "Gemini",
 		"swift": "Swift",
 		"swiftui": "SwiftUI",
-		"macos": "macOS"
+		"macos": "macOS",
+		"kmp": "Kotlin Multiplatform",
+		"java": "Java",
+		"springboot": "Spring Boot",
+		"android": "Android",
+		"ios": "iOS"
 	},
 	"projects": {
+		"odjazd": {
+			"title": "Odjazd",
+			"imageAlt": "Ikona aplikacji Odjazd",
+			"description": [
+				"Aplikacja do sprawdzania rozkładu jazdy pociągów w\u00a0Polsce z\u00a0wyszukiwarką połączeń, tablicami stacyjnymi na żywo, bieżącymi opóźnieniami, utrudnieniami oraz przechowywaniem biletów.",
+				"Stworzona w\u00a0Kotlin Multiplatform, z\u00a0natywnym interfejsem użytkownika na Androidzie i\u00a0iOS."
+			]
+		},
 		"hmd": {
 			"title": "Handy Menu Dashboard",
 			"imageAlt": "Zrzut ekranu aplikacji Handy Menu Dashboard na macOS",
