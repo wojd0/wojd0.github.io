@@ -13,31 +13,19 @@
 		]
 	},
 	{
-		"key": "eternals",
+		"key": "freelance",
 		"tags": [
 			"javascript",
 			"typescript",
 			"react",
 			"angular",
 			"nodejs",
-			"sass",
 			"webflow",
 			"nocode",
-			"saas"
-		]
-	},
-	{
-		"key": "freelance",
-		"tags": [
+			"saas",
 			"wordpress",
-			"joomla",
-			"javascript",
 			"seo",
-			"gcp",
-			"oci",
-			"bootstrap",
-			"jquery",
-			"ecommerce"
+			"gcp"
 		]
 	}
 ]

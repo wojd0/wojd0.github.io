@@ -142,22 +142,14 @@
 	},
 	"experience": {
 		"freelance": {
-			"title": "Freelance Web Developer",
-			"company": "Self-employed",
-			"dates": "May 2021 \u2013 May 2022",
-			"location": "Hybrid \u2013 Wodzis\u0142aw \u015al\u0105ski, Poland",
-			"type": "Freelance",
-			"description": "Created 4 fully fledged websites in WordPress and Joomla. Responsible for designing, building, customising and SEO\u2011optimising those sites. Also tested various cloud computing services including Google Cloud Platform and Oracle Cloud Infrastructure."
-		},
-		"eternals": {
 			"title": "Freelance Software Developer",
-			"company": "The Eternals \u2013 Low Code / Automation / Webflow Agency",
-			"dates": "Mar 2023 \u2013 Jul 2023",
-			"location": "Remote",
+			"company": "Self-employed",
+			"dates": "2021 \u2013 2023",
+			"location": "Remote & Hybrid \u2013 Poland",
 			"type": "Freelance",
 			"description": [
-				"Developed front-end for Chromium-based web browsers and no\u2011code integrations for various platforms.",
-				"Used React, Angular and Node.js, collaborated with a designer to create user-friendly interfaces and ensured smooth user experience, conducted periodical sync meetings with the client to ensure the product met their needs and expectations."
+				"Worked with clients directly and through agency contracts (including The Eternals), developing front-end for Chromium-based browsers, no\u2011code platform integrations, and custom web apps with React, Angular and Node.js. Collaborated with designers and led periodic client syncs to deliver smooth user experiences.",
+				"Earlier, designed, built, customized and SEO\u2011optimized 4 complete websites in WordPress and Joomla, while exploring cloud platforms including Google Cloud Platform and Oracle Cloud Infrastructure."
 			]
 		},
 		"hyland": {

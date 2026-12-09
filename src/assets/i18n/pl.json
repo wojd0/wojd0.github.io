@@ -142,22 +142,14 @@
 	},
 	"experience": {
 		"freelance": {
-			"title": "Freelance Web Developer",
-			"company": "Działalność własna",
-			"dates": "maj 2021 \u2013 maj 2022",
-			"location": "Praca hybrydowa \u2013 Wodzisław Śląski",
-			"type": "Freelance",
-			"description": "Stworzenie 4 kompletnych stron internetowych w\u00a0WordPressie i\u00a0Joomli. Odpowiedzialność za projektowanie, budowę, dostosowywanie i\u00a0optymalizację SEO tych stron. Testowanie różnych usług cloud computing, w\u00a0tym Google Cloud Platform i\u00a0Oracle Cloud\u00a0Infrastructure."
-		},
-		"eternals": {
 			"title": "Freelance Software Developer",
-			"company": "The Eternals \u2013 Low Code / Automation / Webflow Agency",
-			"dates": "mar 2023 \u2013 lip 2023",
-			"location": "Praca zdalna",
+			"company": "Działalność własna",
+			"dates": "2021 \u2013 2023",
+			"location": "Praca zdalna i\u00a0hybrydowa \u2013 Polska",
 			"type": "Freelance",
 			"description": [
-				"Tworzenie front endu dla przeglądarek opartych na Chromium oraz integracji no\u2011code dla różnych\u00a0platform.",
-				"Wykorzystywałem React, Angular i\u00a0Node.js, współpracowałem z\u00a0designerem przy tworzeniu przyjaznych interfejsów i\u00a0zapewnieniu płynnego doświadczenia użytkownika. Prowadziłem regularne spotkania synchronizacyjne z\u00a0klientem, aby upewnić się, że produkt spełnia oczekiwania."
+				"Współpracowałem bezpośrednio z\u00a0klientami oraz w\u00a0ramach zleceń agencyjnych (m.in. The Eternals), tworząc front end dla przeglądarek opartych na Chromium, integracje dla platform no\u2011code oraz aplikacje webowe w\u00a0React, Angularze i\u00a0Node.js. Współpracowałem z\u00a0designerami i\u00a0prowadziłem regularne spotkania z\u00a0klientami, dbając o\u00a0jakość i\u00a0płynność interfejsów.",
+				"Wcześniej zaprojektowałem, zbudowałem, dostosowałem i\u00a0zoptymalizowałem pod kątem SEO 4 kompletne strony internetowe w\u00a0WordPressie i\u00a0Joomli, testując przy tym usługi chmurowe, w\u00a0tym Google Cloud Platform i\u00a0Oracle Cloud\u00a0Infrastructure."
 			]
 		},
 		"hyland": {
