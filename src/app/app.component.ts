@@ -10,7 +10,6 @@ import {
 } from '@angular/core';
 import { TranslateService } from '@ngx-translate/core';
 import { AboutComponent } from './about/about.component';
-import { EducationTimelineComponent } from './education/education-timeline/education-timeline.component';
 import { ExperienceTimelineComponent } from './experience/experience-timeline.component';
 import { HrComponent } from './hr/hr.component';
 import { ProjectList } from './projectList/list.component';
@@ -30,7 +29,6 @@ import { ToolbarComponent } from './toolbar/toolbar.component';
 		HeadingComponent,
 		ProjectList,
 		HrComponent,
-		EducationTimelineComponent,
 		ExperienceTimelineComponent,
 		ButtonsBarComponent,
 	],

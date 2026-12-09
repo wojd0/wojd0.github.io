@@ -37,15 +37,6 @@
     }
   </section>
 
-  <section id="education">
-    @defer (on viewport; hydrate on viewport; hydrate when this.translated()) {
-      <app-heading text="about.education" class="block mt-28 lg:mt-36 mb-14"></app-heading>
-      <app-education-timeline class="block py-16 mt-52 md:mt-32"></app-education-timeline>
-    } @placeholder {
-      <div class="h-96"></div>
-    }
-  </section>
-
   <app-hr></app-hr>
 
   <section id="contact" class="pt-52 pb-56 lg:pt-74 lg:pb-80">
