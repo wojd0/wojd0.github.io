@@ -18,6 +18,24 @@ function cacheControl(request) {
 
 async function handleRequest(event) {
 	const url = new URL(event.request.url);
+	const isLocal = url.hostname === 'localhost' || url.hostname === '127.0.0.1';
+	let shouldRedirect = false;
+
+	if (!isLocal && url.protocol === 'http:') {
+		url.protocol = 'https:';
+		shouldRedirect = true;
+	}
+	if (url.hostname === 'www.wojciech-duda.com') {
+		url.hostname = 'wojciech-duda.com';
+		shouldRedirect = true;
+	}
+	if (url.pathname === '/index.html') {
+		url.pathname = '/';
+		shouldRedirect = true;
+	}
+	if (shouldRedirect) {
+		return Response.redirect(url.toString(), 301);
+	}
 
 	try {
 		return await getAssetFromKV(event, { cacheControl });
