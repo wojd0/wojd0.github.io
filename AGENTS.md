@@ -65,6 +65,10 @@ src/
 
 Toggled by adding/removing `.dark` class on `<html>`. Custom variant in Tailwind: `@custom-variant dark (&:where(.dark, .dark *))`. Theme colors defined in `src/styles.scss` — use `primary-*` (emerald) and `secondary-*` (blue) aliases, `page`, `page-foreground`, `card`, `page-border` semantic tokens.
 
+## Meta preview image
+
+When a change affects the hero section (`src/app/about/`, hero copy in `en.json`, dark theme colors, or fonts), regenerate `src/assets/meta-preview.png` (1200×630 dark-mode capture of the centered hero without the toolbar or scroll-down arrow) and increment the `?v=` query parameter on `og:image` and `twitter:image` in `src/index.html`.
+
 ## Hosting
 
 Dual deployment: GitHub Pages (`angular-cli-ghpages`) and Cloudflare Workers (`wrangler.toml`, site bucket `./dist/browser`). `src/404.html` handles SPA redirect for GitHub Pages.
