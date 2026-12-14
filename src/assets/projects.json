@@ -179,6 +179,46 @@
 		]
 	},
 	{
+		"name": "nocodelib",
+		"year": 2023,
+		"enabled": true,
+		"images": [],
+		"interactions": [
+			{
+				"name": "typescript",
+				"url": "https://www.typescriptlang.org/"
+			},
+			{
+				"name": "rxjs",
+				"url": "https://rxjs.dev/"
+			},
+			{
+				"name": "react",
+				"url": "https://react.dev/"
+			}
+		]
+	},
+	{
+		"name": "adminpanel",
+		"year": 2023,
+		"enabled": true,
+		"images": [],
+		"interactions": [
+			{
+				"name": "typescript",
+				"url": "https://www.typescriptlang.org/"
+			},
+			{
+				"name": "angular",
+				"url": "https://angular.io/"
+			},
+			{
+				"name": "echarts",
+				"url": "https://echarts.apache.org/"
+			}
+		]
+	},
+	{
 		"name": "derry",
 		"year": 2021,
 		"description": [

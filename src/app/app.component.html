@@ -11,16 +11,7 @@
   <section id="projects">
     @defer (on viewport; hydrate on viewport; hydrate when this.translated()) {
       <app-heading text="about.projects" class="block mt-8 mb-14"></app-heading>
-      <app-list type="projects" class="block my-10"></app-list>
-    } @placeholder {
-      <div class="h-96"></div>
-    }
-  </section>
-
-  <section id="work">
-    @defer (on viewport; hydrate on viewport; hydrate when this.translated()) {
-      <app-heading text="about.work" class="block mt-28 lg:mt-36 mb-14"></app-heading>
-      <app-list type="work" class="block my-10"></app-list>
+      <app-list class="block my-10"></app-list>
     } @placeholder {
       <div class="h-96"></div>
     }

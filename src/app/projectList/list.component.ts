@@ -1,7 +1,6 @@
 import {
 	ChangeDetectionStrategy,
 	Component,
-	Input,
 	inject,
 	type OnInit,
 } from '@angular/core';
@@ -18,10 +17,12 @@ import { ProjectComponent } from './project/project.component';
 export class ProjectList implements OnInit {
 	private projectsService = inject(ProjectsService);
 
-	projects?: ProjectInfo[];
-	@Input() type: string = 'projects';
+	withImages: ProjectInfo[] = [];
+	withoutImages: ProjectInfo[] = [];
 
 	ngOnInit(): void {
-		this.projects = this.projectsService.getProjectsInfo(this.type);
+		const projects = this.projectsService.getProjectsInfo();
+		this.withImages = projects.filter((p) => p.images.length > 0);
+		this.withoutImages = projects.filter((p) => p.images.length === 0);
 	}
 }
