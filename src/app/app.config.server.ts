@@ -6,7 +6,10 @@ import { serverRoutes } from './app.routes.server';
 
 const serverConfig: ApplicationConfig = {
 	providers: [
-		provideRouter([]),
+		provideRouter([
+			{ path: '', children: [] },
+			{ path: 'pl', children: [] },
+		]),
 		provideServerRendering(withRoutes(serverRoutes)),
 	],
 };

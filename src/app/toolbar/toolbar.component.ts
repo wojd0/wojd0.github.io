@@ -16,6 +16,7 @@ import { HideNotLoadedDirective } from '../shared/hideNotLoaded.directive';
 export class ToolbarComponent {
 	darkMode = input.required<boolean>();
 	flag = input.required<string>();
+	languageUrl = input.required<string>();
 
 	toggleDarkMode = output();
 	toggleLanguage = output();
