@@ -7,9 +7,7 @@
     </h1>
   </div>
 
-  <p class="w-4/5 xl:w-2/5 pt-6 pb-6 mx-auto text-lg text-center text-page-foreground">
-    {{ 'about.description' | translate}}</p>
-  <app-buttons-bar [buttons]="this.buttons" [expanded]="true"></app-buttons-bar>
+  <app-buttons-bar class="block pt-8" [buttons]="this.buttons" [expanded]="true"></app-buttons-bar>
   <div
     class="w-full flex justify-center pt-6 motion-safe:animate-pulse [animation-duration:8s] [animation-timing-function:ease]">
     <a href="#projects" [attr.aria-label]="'a11y.scrollToProjects' | translate">

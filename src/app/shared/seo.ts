@@ -11,16 +11,16 @@ const seo: Record<
 	en: {
 		path: '/',
 		locale: 'en_US',
-		title: 'Wojciech Duda | Software Developer – Portfolio',
+		title: 'Wojciech Duda | Software Developer',
 		description:
-			'Portfolio of Wojciech Duda – Software Developer working with Angular and TypeScript. I like solving challenges that need technical thinking and creativity. See my projects and experience.',
+			'Portfolio of Wojciech Duda – Software Developer working with Angular and TypeScript. See my projects and experience.',
 	},
 	pl: {
 		path: '/pl/',
 		locale: 'pl_PL',
-		title: 'Wojciech Duda | Software Developer – Portfolio',
+		title: 'Wojciech Duda | Software Developer',
 		description:
-			'Portfolio Wojciecha Dudy – Software Developera pracującego z Angularem i TypeScriptem. Lubię rozwiązywać problemy wymagające technicznego myślenia i kreatywności. Zobacz moje projekty i doświadczenie.',
+			'Portfolio Wojciecha Dudy – Software Developera pracującego z Angularem i TypeScriptem. Zobacz moje projekty i doświadczenie.',
 	},
 };
 
