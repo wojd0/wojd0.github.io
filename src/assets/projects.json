@@ -115,40 +115,6 @@
 		"enabled": true
 	},
 	{
-		"name": "webflowrepo",
-		"year": 2023,
-		"images": [
-			{
-				"alt": "Screenshot of the Webflow Library project's website",
-				"src": "assets/webflowrepo-thumb.webp",
-				"full": "assets/webflowrepo-ss.webp",
-				"width": 1218,
-				"height": 663
-			},
-			{
-				"alt": "Full view of the Webflow Library project",
-				"src": "assets/complib-full.webp",
-				"width": 1916,
-				"height": 962
-			}
-		],
-		"interactions": [
-			{
-				"name": "typescript",
-				"url": "https://www.typescriptlang.org/"
-			},
-			{
-				"name": "angular",
-				"url": "https://angular.io/"
-			},
-			{
-				"name": "firebase",
-				"url": "https://firebase.google.com/"
-			}
-		],
-		"enabled": true
-	},
-	{
 		"name": "timeline",
 		"year": 2023,
 		"description": [

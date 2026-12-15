@@ -31,7 +31,6 @@
 		"bootstrap": "Bootstrap",
 		"jquery": "jQuery",
 		"ecommerce": "E-commerce",
-		"firebase": "Firebase",
 		"rxjs": "RxJS",
 		"leaflet": "Leaflet",
 		"beercss": "Beer CSS",
@@ -80,13 +79,6 @@
 			"description": [
 				"A Google Forms alike tool for creating forms and reviewing results. Designed with simplicity in mind.",
 				"Besides a sleek\u2011looking front end made in Angular, I also created an extensive API server in NestJS featuring data safety and type checking."
-			]
-		},
-		"webflowrepo": {
-			"title": "Webflow repository",
-			"imageAlt": "Screenshot of the Webflow Library project",
-			"description": [
-				"A simple gallery for user\u2011created  Webflow components. Features extensive filtering options, easy access management and a stylized design. Created using Firebase API and Angular."
 			]
 		},
 		"derry": {

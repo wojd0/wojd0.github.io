@@ -32,7 +32,6 @@
 		"bootstrap": "Bootstrap",
 		"jquery": "jQuery",
 		"ecommerce": "E-commerce",
-		"firebase": "Firebase",
 		"rxjs": "RxJS",
 		"leaflet": "Leaflet",
 		"beercss": "Beer CSS",
@@ -81,13 +80,6 @@
 			"description": [
 				"Narzędzie do tworzenia formularzy i\u00a0przeglądania wyników, podobne do Google Forms. Zaprojektowane z\u00a0myślą o\u00a0prostocie.",
 				"Oprócz eleganckiego front endu stworzonego w\u00a0Angularze, zbudowałem również rozbudowany serwer API w\u00a0NestJS zapewniający bezpieczeństwo danych i\u00a0kontrolę typów."
-			]
-		},
-		"webflowrepo": {
-			"title": "Repozytorium Webflow",
-			"imageAlt": "Zrzut ekranu projektu Webflow Library",
-			"description": [
-				"Prosta galeria komponentów Webflow tworzonych przez użytkowników. Oferuje rozbudowane opcje filtrowania, łatwe zarządzanie dostępem oraz stylizowany design. Stworzona z\u00a0wykorzystaniem Firebase API i\u00a0Angulara."
 			]
 		},
 		"derry": {

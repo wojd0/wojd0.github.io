@@ -64,7 +64,6 @@ Personal projects, each with a year, a stack list, and real screenshots in `src/
 |---|---|---|
 | Handy Menu Dashboard (macOS menu bar app) | 2026 | Swift, SwiftUI, macOS |
 | Paragony (receipt app with Google Gemini) | 2025 | TypeScript, Next.js, React, Tailwind CSS, Gemini |
-| Webflow repository | 2023 | TypeScript, Angular, Firebase |
 | Github Timeline | 2023 | TypeScript, React, RxJS |
 | PolyForms | 2022 | TypeScript, Angular, Beer CSS, NestJS, Ngx Charts |
 | Derry Virtual Guide (Erasmus project) | 2021 | WordPress, Leaflet |
