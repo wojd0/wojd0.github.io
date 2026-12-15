@@ -17,6 +17,7 @@ export interface Repo {
 export interface ProjectInfo {
 	name: string;
 	year?: number;
+	website?: string;
 	images: Image[];
 	interactions: Omit<InteractionButton, 'icon'>[];
 	enabled: boolean;

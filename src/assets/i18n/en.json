@@ -162,6 +162,9 @@
 			]
 		}
 	},
+	"project": {
+		"website": "Website"
+	},
 	"a11y": {
 		"toggleDarkMode": "Toggle dark mode",
 		"switchLanguage": "Switch language",

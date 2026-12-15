@@ -11,9 +11,12 @@
         </div>
     </div>
     }
-    <h3 class="text-page-foreground font-semibold leading-snug font-oxanium text-2xl mt-1">
-        {{ this.title() }}
-    </h3>
+    <div class="flex items-start justify-between gap-3 mt-1">
+        <h3 class="min-w-0 break-words text-page-foreground font-semibold leading-snug font-oxanium text-2xl">
+            {{ this.title() }}
+        </h3>
+        <ng-content select="[cardTitleAction]"></ng-content>
+    </div>
     @if (this.subtitle()) {
     <div class="text-page-foreground/60 text-sm mt-0.5">
         {{ this.subtitle() }}

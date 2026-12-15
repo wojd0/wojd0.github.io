@@ -3,6 +3,14 @@
   [description]="localizedArray('projects.' + this.project.name + '.description')"
   [tags]="this.tags"
   [tagsLead]="this.project.year?.toString()">
+  @if (this.project.website) {
+  <a cardTitleAction [href]="this.project.website" target="_blank" rel="noopener noreferrer"
+    class="shrink-0 mt-0.5 inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-medium text-white
+    bg-primary-700 hover:bg-primary-600 transition-colors">
+    <span>{{ 'project.website' | translate }}</span>
+    <i class="ph ph-arrow-square-out text-sm" aria-hidden="true"></i>
+  </a>
+  }
   @if (this.project.images.length > 0) {
   <app-lightbox [images]="this.project.images" [alt]="('projects.' + this.project.name + '.imageAlt') | translate"
     class="flex-none block w-full lg:h-64 mb-4">
